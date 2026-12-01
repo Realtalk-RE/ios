@@ -1,0 +1,15 @@
+{
+  "originHash" : "fa594ee11049691931dc85347793f1d0902e4152875adb346c60a1aa7b890ae7",
+  "pins" : [
+    {
+      "identity" : "immersivemap",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/artembobkin/ImmersiveMap.git",
+      "state" : {
+        "revision" : "d1e5f5d007dffe73684408d846d95bc90246569f",
+        "version" : "0.9.0"
+      }
+    }
+  ],
+  "version" : 3
+}
