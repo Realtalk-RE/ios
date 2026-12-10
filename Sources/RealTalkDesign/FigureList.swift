@@ -1,1 +1,1 @@
-../../../../systems/design/components/FigureList/FigureList.swift
+../../systems/design/components/FigureList/FigureList.swift

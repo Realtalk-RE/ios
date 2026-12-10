@@ -1,1 +1,1 @@
-../../../../systems/design/components/Pager/Pager.swift
+../../systems/design/components/Pager/Pager.swift

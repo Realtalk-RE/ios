@@ -1,1 +1,1 @@
-../../../../systems/design/components/MapComparison/IsometricMap.swift
+../../systems/design/components/MapComparison/IsometricMap.swift

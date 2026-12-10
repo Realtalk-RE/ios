@@ -1,1 +1,1 @@
-../../../../systems/design/components/SectionHead/SectionHead.swift
+../../systems/design/components/SectionHead/SectionHead.swift

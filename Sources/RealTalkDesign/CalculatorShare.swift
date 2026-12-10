@@ -1,1 +1,1 @@
-../../../../systems/design/components/Calculator/CalculatorShare.swift
+../../systems/design/components/Calculator/CalculatorShare.swift

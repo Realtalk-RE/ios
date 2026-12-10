@@ -1,1 +1,1 @@
-../../../../systems/design/components/BreakingBanner/BreakingBanner.swift
+../../systems/design/components/BreakingBanner/BreakingBanner.swift

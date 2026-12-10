@@ -1,1 +1,1 @@
-../../../../systems/design/components/ManagerReview/ManagerReview.swift
+../../systems/design/components/ManagerReview/ManagerReview.swift

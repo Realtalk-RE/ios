@@ -1,1 +1,1 @@
-../../../../systems/design/components/NewsFeed/NewsFeed.swift
+../../systems/design/components/NewsFeed/NewsFeed.swift

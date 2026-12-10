@@ -1,1 +1,1 @@
-../../../../systems/design/components/SpacesRoom/SpacesClip.swift
+../../systems/design/components/SpacesRoom/SpacesClip.swift

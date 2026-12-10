@@ -1,1 +1,1 @@
-../../../../systems/design/components/ThreadComposer/ThreadComposer.swift
+../../systems/design/components/ThreadComposer/ThreadComposer.swift

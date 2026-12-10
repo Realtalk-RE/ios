@@ -1,1 +1,1 @@
-../../../../systems/design/components/ReceiptPrinter/ReceiptPrinter.swift
+../../systems/design/components/ReceiptPrinter/ReceiptPrinter.swift

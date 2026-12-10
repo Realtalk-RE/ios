@@ -1,1 +1,1 @@
-../../../../systems/design/components/SpacesRoom/SpacesRoomCard.swift
+../../systems/design/components/SpacesRoom/SpacesRoomCard.swift

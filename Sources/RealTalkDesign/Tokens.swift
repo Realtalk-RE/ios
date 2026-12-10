@@ -1,1 +1,1 @@
-../../../../systems/design/tokens/swiftui/Tokens.swift
+../../systems/design/tokens/swiftui/Tokens.swift

@@ -1,1 +1,1 @@
-../../../../systems/design/components/Calculator/CalculatorProgress.swift
+../../systems/design/components/Calculator/CalculatorProgress.swift

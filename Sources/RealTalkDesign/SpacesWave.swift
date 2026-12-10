@@ -1,1 +1,1 @@
-../../../../systems/design/components/SpacesRoom/SpacesWave.swift
+../../systems/design/components/SpacesRoom/SpacesWave.swift

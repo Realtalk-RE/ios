@@ -1,1 +1,1 @@
-../../../../systems/design/components/QuoteCard/QuoteCard.swift
+../../systems/design/components/QuoteCard/QuoteCard.swift

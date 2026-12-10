@@ -1,1 +1,1 @@
-../../../../systems/design/components/PostPoll/PostPoll.swift
+../../systems/design/components/PostPoll/PostPoll.swift

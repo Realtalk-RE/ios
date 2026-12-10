@@ -1,1 +1,1 @@
-../../../../systems/design/components/SpacesRoom/SpacesChat.swift
+../../systems/design/components/SpacesRoom/SpacesChat.swift

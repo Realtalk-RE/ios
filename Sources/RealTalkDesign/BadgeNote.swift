@@ -1,1 +1,1 @@
-../../../../systems/design/components/Badge/BadgeNote.swift
+../../systems/design/components/Badge/BadgeNote.swift

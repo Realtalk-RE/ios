@@ -1,1 +1,1 @@
-../../../../systems/design/components/PropertyCard/PropertyCard.swift
+../../systems/design/components/PropertyCard/PropertyCard.swift

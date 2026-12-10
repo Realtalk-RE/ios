@@ -1,1 +1,1 @@
-../../../../systems/design/components/Icon/Icon.swift
+../../systems/design/components/Icon/Icon.swift

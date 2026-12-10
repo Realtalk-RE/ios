@@ -1,1 +1,1 @@
-../../../../systems/design/components/SettingsList/SettingsList.swift
+../../systems/design/components/SettingsList/SettingsList.swift

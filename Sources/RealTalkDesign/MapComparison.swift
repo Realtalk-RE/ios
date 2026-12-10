@@ -1,1 +1,1 @@
-../../../../systems/design/components/MapComparison/MapComparison.swift
+../../systems/design/components/MapComparison/MapComparison.swift

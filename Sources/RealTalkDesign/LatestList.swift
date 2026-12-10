@@ -1,1 +1,1 @@
-../../../../systems/design/components/LatestList/LatestList.swift
+../../systems/design/components/LatestList/LatestList.swift

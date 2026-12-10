@@ -1,1 +1,1 @@
-../../../../systems/design/components/SpacesRoom/SpacesPerson.swift
+../../systems/design/components/SpacesRoom/SpacesPerson.swift

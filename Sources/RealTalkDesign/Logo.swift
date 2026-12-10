@@ -1,1 +1,1 @@
-../../../../systems/design/components/Logo/Logo.swift
+../../systems/design/components/Logo/Logo.swift

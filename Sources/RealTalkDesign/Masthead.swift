@@ -1,1 +1,1 @@
-../../../../systems/design/components/Masthead/Masthead.swift
+../../systems/design/components/Masthead/Masthead.swift

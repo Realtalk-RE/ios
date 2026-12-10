@@ -1,1 +1,1 @@
-../../../../systems/design/components/Kicker/Kicker.swift
+../../systems/design/components/Kicker/Kicker.swift

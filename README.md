@@ -1,7 +1,7 @@
 # RealTalk iOS
 
 - `App/RealTalk.xcodeproj` is the iPhone app (`com.realtalkrealestate.app`, iOS 18+).
-- `Sources/RealTalkDesign/` is the design system package, symlinked from `systems/design`.
+- `Sources/RealTalkDesign/` is the design system package, symlinked from the `systems/design` submodule (`Realtalk-RE/design`).
 
 The app needs Xcode's Metal toolchain for the map library:
 
@@ -9,7 +9,14 @@ The app needs Xcode's Metal toolchain for the map library:
 xcodebuild -downloadComponent MetalToolchain
 ```
 
-Build it from `apps/IOS`:
+Clone with submodules, then build from the repo root:
+
+```bash
+git clone --recurse-submodules https://github.com/Realtalk-RE/ios.git COET/Projects/RealTalk/apps/ios
+```
+
+The app builds against COET's map library through `../../../../Libraries/COETMap/ios/COETMap`,
+so keep the repo at `COET/Projects/RealTalk/apps/ios` beside `COET/Libraries/COETMap`.
 
 ```bash
 xcodebuild -project App/RealTalk.xcodeproj -scheme RealTalk -destination 'generic/platform=iOS Simulator' build

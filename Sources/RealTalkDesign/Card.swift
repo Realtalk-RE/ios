@@ -1,1 +1,1 @@
-../../../../systems/design/components/Card/Card.swift
+../../systems/design/components/Card/Card.swift

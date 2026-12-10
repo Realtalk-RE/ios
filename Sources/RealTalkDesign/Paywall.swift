@@ -1,1 +1,1 @@
-../../../../systems/design/components/Paywall/Paywall.swift
+../../systems/design/components/Paywall/Paywall.swift

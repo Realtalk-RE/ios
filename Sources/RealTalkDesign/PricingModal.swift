@@ -1,1 +1,1 @@
-../../../../systems/design/components/PricingModal/PricingModal.swift
+../../systems/design/components/PricingModal/PricingModal.swift

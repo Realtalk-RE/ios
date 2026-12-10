@@ -1,1 +1,1 @@
-../../../../systems/design/components/Avatar/AvatarGroup.swift
+../../systems/design/components/Avatar/AvatarGroup.swift

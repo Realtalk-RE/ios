@@ -1,1 +1,1 @@
-../../../../systems/design/components/ArticleReader/ArticleReader.swift
+../../systems/design/components/ArticleReader/ArticleReader.swift

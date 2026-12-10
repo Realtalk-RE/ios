@@ -1,1 +1,1 @@
-../../../../systems/design/components/Ticker/Ticker.swift
+../../systems/design/components/Ticker/Ticker.swift

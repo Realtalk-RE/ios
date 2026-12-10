@@ -1,1 +1,1 @@
-../../../../systems/design/components/VideoPlayer/VideoCard.swift
+../../systems/design/components/VideoPlayer/VideoCard.swift

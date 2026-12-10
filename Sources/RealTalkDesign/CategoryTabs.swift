@@ -1,1 +1,1 @@
-../../../../systems/design/components/CategoryTabs/CategoryTabs.swift
+../../systems/design/components/CategoryTabs/CategoryTabs.swift

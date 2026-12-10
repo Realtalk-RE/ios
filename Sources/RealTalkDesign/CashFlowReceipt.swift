@@ -1,1 +1,1 @@
-../../../../systems/design/components/Calculator/CashFlowReceipt.swift
+../../systems/design/components/Calculator/CashFlowReceipt.swift

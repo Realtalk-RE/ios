@@ -6,13 +6,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/../../.claude/hooks/enforce-design-tokens.cjs\"",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/enforce-design-tokens.cjs\"",
             "timeout": 10,
-            "statusMessage": "Checking against systems/design tokens..."
+            "statusMessage": "Checking against design tokens..."
           },
           {
             "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/../../.claude/hooks/ban-code-comments.cjs\"",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/ban-code-comments.cjs\"",
             "timeout": 10,
             "statusMessage": "Checking for code comments..."
           }

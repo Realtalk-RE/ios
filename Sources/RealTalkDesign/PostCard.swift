@@ -1,1 +1,1 @@
-../../../../systems/design/components/PostCard/PostCard.swift
+../../systems/design/components/PostCard/PostCard.swift

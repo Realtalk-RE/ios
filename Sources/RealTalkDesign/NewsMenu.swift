@@ -1,1 +1,1 @@
-../../../../systems/design/components/NewsMenu/NewsMenu.swift
+../../systems/design/components/NewsMenu/NewsMenu.swift

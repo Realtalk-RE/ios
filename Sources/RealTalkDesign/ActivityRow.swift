@@ -1,1 +1,1 @@
-../../../../systems/design/components/ActivityRow/ActivityRow.swift
+../../systems/design/components/ActivityRow/ActivityRow.swift

@@ -1,1 +1,1 @@
-../../../../systems/design/components/AdCard/AdCard.swift
+../../systems/design/components/AdCard/AdCard.swift

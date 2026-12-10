@@ -1,1 +1,1 @@
-../../../../systems/design/components/ListingDetail/ListingDetail.swift
+../../systems/design/components/ListingDetail/ListingDetail.swift

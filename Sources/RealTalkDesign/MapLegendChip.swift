@@ -1,1 +1,1 @@
-../../../../systems/design/components/MapComparison/MapLegendChip.swift
+../../systems/design/components/MapComparison/MapLegendChip.swift

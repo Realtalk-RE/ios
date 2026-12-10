@@ -1,1 +1,1 @@
-../../../../systems/design/components/SearchMap/SearchMapListingCard.swift
+../../systems/design/components/SearchMap/SearchMapListingCard.swift

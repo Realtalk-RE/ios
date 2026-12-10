@@ -1,1 +1,1 @@
-../../../../systems/design/components/TownWidget/TownWidget.swift
+../../systems/design/components/TownWidget/TownWidget.swift

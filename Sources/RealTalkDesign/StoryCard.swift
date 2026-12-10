@@ -1,1 +1,1 @@
-../../../../systems/design/components/StoryCard/StoryCard.swift
+../../systems/design/components/StoryCard/StoryCard.swift

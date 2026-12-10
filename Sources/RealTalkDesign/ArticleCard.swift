@@ -1,1 +1,1 @@
-../../../../systems/design/components/ArticleCard/ArticleCard.swift
+../../systems/design/components/ArticleCard/ArticleCard.swift

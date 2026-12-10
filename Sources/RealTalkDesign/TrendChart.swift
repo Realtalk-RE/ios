@@ -1,1 +1,1 @@
-../../../../systems/design/components/TrendChart/TrendChart.swift
+../../systems/design/components/TrendChart/TrendChart.swift

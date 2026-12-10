@@ -1,1 +1,1 @@
-../../../../systems/design/components/DealPoll/DealPoll.swift
+../../systems/design/components/DealPoll/DealPoll.swift

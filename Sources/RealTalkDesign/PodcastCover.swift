@@ -1,1 +1,1 @@
-../../../../systems/design/components/Podcast/PodcastCover.swift
+../../systems/design/components/Podcast/PodcastCover.swift

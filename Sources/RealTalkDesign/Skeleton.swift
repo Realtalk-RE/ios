@@ -1,1 +1,1 @@
-../../../../systems/design/components/Skeleton/Skeleton.swift
+../../systems/design/components/Skeleton/Skeleton.swift

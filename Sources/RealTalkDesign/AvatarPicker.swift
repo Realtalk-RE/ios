@@ -1,1 +1,1 @@
-../../../../systems/design/components/AvatarPicker/AvatarPicker.swift
+../../systems/design/components/AvatarPicker/AvatarPicker.swift

@@ -1,1 +1,1 @@
-../../../../systems/design/components/LiveRoom/LiveRoom.swift
+../../systems/design/components/LiveRoom/LiveRoom.swift

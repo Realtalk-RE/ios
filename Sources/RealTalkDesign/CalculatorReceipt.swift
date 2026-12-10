@@ -1,1 +1,1 @@
-../../../../systems/design/components/Calculator/CalculatorReceipt.swift
+../../systems/design/components/Calculator/CalculatorReceipt.swift

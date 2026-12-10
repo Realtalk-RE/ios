@@ -1,1 +1,1 @@
-../../../../systems/design/components/ChartCard/ChartCard.swift
+../../systems/design/components/ChartCard/ChartCard.swift

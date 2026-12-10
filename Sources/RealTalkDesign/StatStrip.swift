@@ -1,1 +1,1 @@
-../../../../systems/design/components/StatStrip/StatStrip.swift
+../../systems/design/components/StatStrip/StatStrip.swift

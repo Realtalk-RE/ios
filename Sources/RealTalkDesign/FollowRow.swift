@@ -1,1 +1,1 @@
-../../../../systems/design/components/FollowRow/FollowRow.swift
+../../systems/design/components/FollowRow/FollowRow.swift

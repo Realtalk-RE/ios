@@ -1,1 +1,1 @@
-../../../../systems/design/components/Story/Story.swift
+../../systems/design/components/Story/Story.swift

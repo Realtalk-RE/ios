@@ -1,1 +1,1 @@
-../../../../systems/design/components/PortfolioList/PortfolioList.swift
+../../systems/design/components/PortfolioList/PortfolioList.swift

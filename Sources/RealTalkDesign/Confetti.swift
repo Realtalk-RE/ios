@@ -1,1 +1,1 @@
-../../../../systems/design/components/Confetti/Confetti.swift
+../../systems/design/components/Confetti/Confetti.swift

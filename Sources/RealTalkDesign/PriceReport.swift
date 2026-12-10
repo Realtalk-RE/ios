@@ -1,1 +1,1 @@
-../../../../systems/design/components/PriceReport/PriceReport.swift
+../../systems/design/components/PriceReport/PriceReport.swift

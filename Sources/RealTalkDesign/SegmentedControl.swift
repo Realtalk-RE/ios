@@ -1,1 +1,1 @@
-../../../../systems/design/components/SegmentedControl/SegmentedControl.swift
+../../systems/design/components/SegmentedControl/SegmentedControl.swift

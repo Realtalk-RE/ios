@@ -1,1 +1,1 @@
-../../../../systems/design/components/LiveIndicator/LiveIndicator.swift
+../../systems/design/components/LiveIndicator/LiveIndicator.swift

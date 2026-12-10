@@ -1,1 +1,1 @@
-../../../../systems/design/components/FeedColumn/FeedColumn.swift
+../../systems/design/components/FeedColumn/FeedColumn.swift
