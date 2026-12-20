@@ -250,7 +250,7 @@ if (!findings.length) allow();
 const shown = findings.slice(0, 8);
 const more = findings.length > shown.length ? `\n- …and ${findings.length - shown.length} more` : "";
 deny(
-	`Blocked: ${path.basename(filePath)} contains code comments, which this repo bans (see /CLAUDE.md, "No code comments").\n\n- ${shown.join("\n- ")}${more}\n\n` +
+	`Blocked: ${path.basename(filePath)} contains code comments, which this repo bans (see AGENTS.md).\n\n- ${shown.join("\n- ")}${more}\n\n` +
 		"Remove them. Say it in code instead: a clearer name, a smaller named function, a named constant, a type, or a test. " +
 		"Context that truly belongs outside the code goes in the commit message, PR description, or a README/AGENTS.md. " +
 		"Only machine-read directives are allowed (shebang, //go:embed, -- +goose, @ts-expect-error, eslint-disable, svelte-ignore, JSDoc @type/@param type tags, swift-tools-version). " +
