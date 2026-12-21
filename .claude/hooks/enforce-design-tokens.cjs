@@ -93,7 +93,7 @@ const content = newContent();
 if (!content.trim()) allow();
 
 const TOKEN_DOCS =
-	"See systems/design/tokens/swiftui/Tokens.swift and systems/design/README.md " +
+	"See systems/design/tokens/swiftui/Tokens.swift and systems/design/components/ " +
 	"for the token to use instead. No new tokens: if the design system truly lacks " +
 	"what you need, add it to systems/design/ first (see AGENTS.md), don't hand-roll it here.";
 
