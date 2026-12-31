@@ -1,7 +1,7 @@
 import RealTalkDesign
 
 enum AppTab: String, CaseIterable {
-	case today, podcasts, analyze, map, you
+	case today, podcasts, analyze, map, you, menu
 
 	var title: String {
 		rawValue.capitalized
@@ -14,6 +14,7 @@ enum AppTab: String, CaseIterable {
 		case .analyze: "analyze"
 		case .map: "pin"
 		case .you: "account"
+		case .menu: "grid"
 		}
 	}
 
@@ -24,6 +25,7 @@ enum AppTab: String, CaseIterable {
 		case .analyze: "/analyze"
 		case .map: "/map"
 		case .you: "/me"
+		case .menu: "/site-map"
 		}
 	}
 

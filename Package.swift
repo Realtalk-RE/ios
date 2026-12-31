@@ -1,16 +1,18 @@
 // swift-tools-version: 6.0
 import PackageDescription
 
+let coetMapEngineFloor: [SupportedPlatform] = [.iOS(.v18), .macOS(.v15)]
+let coetSharedMapLibrary = "../../../../Libraries/COETMap/ios/COETMap"
+let componentLanguageModes: [SwiftLanguageMode] = [.v5]
+
 let package = Package(
 	name: "RealTalkDesign",
-	// iOS 18 / macOS 15: the floor of COETMap's ImmersiveMap engine.
-	platforms: [.iOS(.v18), .macOS(.v15)],
+	platforms: coetMapEngineFloor,
 	products: [
 		.library(name: "RealTalkDesign", targets: ["RealTalkDesign"])
 	],
 	dependencies: [
-		// COET's shared map library (~/COET/Libraries/COETMap).
-		.package(path: "../../../../Libraries/COETMap/ios/COETMap")
+		.package(path: coetSharedMapLibrary)
 	],
 	targets: [
 		.target(
@@ -19,6 +21,5 @@ let package = Package(
 			path: "Sources/RealTalkDesign"
 		)
 	],
-	// Tools 6.0 is for the iOS 18 platform floor; the components stay in Swift 5 mode.
-	swiftLanguageModes: [.v5]
+	swiftLanguageModes: componentLanguageModes
 )

@@ -30,6 +30,8 @@ struct RootView: View {
 	private var screen: some View {
 		if tab == .today {
 			NewsView(model: news) { path.append($0) }
+		} else if tab == .menu {
+			MenuView { activeTab = $0.rawValue }
 		} else {
 			WebOnlyView(tab: tab)
 		}
